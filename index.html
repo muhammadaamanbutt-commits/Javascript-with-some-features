@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Responsive Page</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.3.2 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+    <header>
+        <nav class="navbar bg-dark navbar-dark">
+            <div class="container">
+                <a class="navbar-brand">Navbar</a>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">
+                        Search
+                    </button>
+                </form>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-4">
+        <div class="text-center">
+            <h3>Chapter # 1-7 | Introduction to JavaScript</h3>
+        </div>
+
+        <hr class="my-4">
+
+        <div class="text-center">
+            <h3>Actions</h3>
+            <div id="buttons" class="mt-4">
+                <div class="row g-3 justify-content-center">
+                    <!-- Row 1 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="alertName()">Alert Name</button>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="alertNumber()">Alert Number</button>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="showVariable()">Show Variable Names</button>
+                    </div>
+                    <!-- Row 2 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="showCamelCase()">Show Camel Case</button>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="addNumbers()">Add 2 Numbers</button>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="subtractNumbers()">Subtract 2 Numbers</button>
+                    </div>
+                    <!-- Row 3 -->
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="multiplyNumbers()">Multiply 2 Numbers</button>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="divideNumbers()">Divide 2 Numbers</button>
+                    </div>
+                    <div class="col-12 col-sm-6 col-md-4 col-lg-3">
+                        <button class="btn" onclick="calculateNumbers()">Calculate Numbers</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-5">
+            <div class="col-12 col-md-8 mx-auto">
+                <div class="text-center mb-4">
+                    <h4>Original Statement</h4>
+                    <div class="input-group">
+                        <input type="text" id="originalstatement" class="form-control form-control-lg" readonly>
+                        <button class="btn btn-outline-secondary" onclick="clearStatement()">Clear</button>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <h4>Output / Result</h4>
+                    <div class="input-group">
+                        <input type="text" id="clearoutput" class="form-control form-control-lg" readonly>
+                        <button class="btn btn-outline-danger" onclick="clearOutput()">Clear</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center py-3 bg-light mt-5">
+        <p>&copy; 2024 Your Company. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+
+    <!-- My script -->
+    <script src="./script.js"></script>
+</body>
+</html>
